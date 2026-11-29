@@ -223244,6 +223244,66 @@
       "company": "Aerospike, Inc.",
       "ats": "rippling",
       "slug": "aerospike-inc"
+    },
+    {
+      "company": "Paypal",
+      "ats": "workday",
+      "slug": "paypal:1:jobs/job/san-jose-california-united-states-of-america/mobile-engineer-intern---summer-2027_r0138583"
+    },
+    {
+      "company": "Paypal",
+      "ats": "workday",
+      "slug": "paypal:1:jobs/job/san-jose-california-united-states-of-america/machine-learning-engineer-intern---summer-2027_r0138581"
+    },
+    {
+      "company": "Paypal",
+      "ats": "workday",
+      "slug": "paypal:1:jobs/job/san-jose-california-united-states-of-america/software-engineer-intern---summer-2027_r0138586"
+    },
+    {
+      "company": "Paypal",
+      "ats": "workday",
+      "slug": "paypal:1:jobs/job/san-jose-california-united-states-of-america/machine-learning-engineer-phd-intern---summer-2027_r0138579"
+    },
+    {
+      "company": "Paypal",
+      "ats": "workday",
+      "slug": "paypal:1:jobs/job/san-jose-california-united-states-of-america/data-scientist-intern---summer-2027_r0138582"
+    },
+    {
+      "company": "Ttmtech",
+      "ats": "workday",
+      "slug": "ttmtech:5:jobs/job/syracuse-ny/software-engineering-intern---summer-2027_r18253"
+    },
+    {
+      "company": "Travelhrportal",
+      "ats": "workday",
+      "slug": "travelhrportal:1:jobs/job/manchester-united-kingdom/solutions-engineer_j-83663"
+    },
+    {
+      "company": "Ttmtech",
+      "ats": "workday",
+      "slug": "ttmtech:5:jobs/job/syracuse-ny/electrical-engineering-intern_r17947"
+    },
+    {
+      "company": "Ttmtech",
+      "ats": "workday",
+      "slug": "ttmtech:5:jobs/job/farmingdale-ny/software-engineering-internship_r17948"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/senior---principal-machine-learning-scientist--scientific-reasoning-models_202602-103618"
+    },
+    {
+      "company": "Ttmtech",
+      "ats": "workday",
+      "slug": "ttmtech:5:jobs/job/farmingdale-ny/electrical-design-engineer-i_r18517"
+    },
+    {
+      "company": "Job Application for Senior Machine Learning Engineer at ID5",
+      "ats": "greenhouse",
+      "slug": "id5"
     }
   ],
   "greenhouse": [
