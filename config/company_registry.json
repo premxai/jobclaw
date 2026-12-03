@@ -224359,6 +224359,416 @@
       "company": "Medfar is looking for a Software Engineer in Inspiredge, First Floor, Plot #7A, Hill No. 2, APIIC IT Park, Rushikonda, Madhurawada, Visakhapatnam, Andhra Pradesh, India",
       "ats": "smartrecruiters",
       "slug": "medfar"
+    },
+    {
+      "company": "Archgroup",
+      "ats": "workday",
+      "slug": "archgroup:1:careers/job/greensboro-nc-united-states-of-america/digital-product-management-intern_r26_1134"
+    },
+    {
+      "company": "Boeing",
+      "ats": "workday",
+      "slug": "boeing:1:external_subsidiary/job/usa---huntsville-al/entry-level-electrical-engineer_jr2026527967"
+    },
+    {
+      "company": "Ameren",
+      "ats": "workday",
+      "slug": "ameren:1:external/job/st-louis-mo/application-development-co-op_034623-1"
+    },
+    {
+      "company": "Soti",
+      "ats": "workday",
+      "slug": "soti:3:soti-next-gen/job/mississauga-canada--meadowvale-office-hq/software-developer-intern---full-stack-development--may-2027---12-months-_r10748"
+    },
+    {
+      "company": "Langanengineeringandenvironmentalservicesllc",
+      "ats": "greenhouse",
+      "slug": "langanengineeringandenvironmentalservicesllc"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/new-york-city/xmlname-2027-summer-intern---ai-for-drug-discovery--aidd-_202611-130703-1"
+    },
+    {
+      "company": "Ebay",
+      "ats": "workday",
+      "slug": "ebay:5:apply/job/new-york-city/software-engineer-2--search-backend_r0077548"
+    },
+    {
+      "company": "Veradigm",
+      "ats": "workday",
+      "slug": "veradigm:12:vr/job/raleigh-nc/client-success-analytics-intern_jr11224"
+    },
+    {
+      "company": "Niagarawater",
+      "ats": "workday",
+      "slug": "niagarawater:5:niagara/job/corp-main---diamond-bar-ca/systems-development-engineer-i_r57494"
+    },
+    {
+      "company": "Revelyst",
+      "ats": "workday",
+      "slug": "revelyst:1:external_revelyst/job/irvine-ca/marketing-analyst-intern_r0013674-1"
+    },
+    {
+      "company": "Outfrontmedia",
+      "ats": "workday",
+      "slug": "outfrontmedia:1:outfrontmedia/job/new-york-ny/data-engineer_r-005326"
+    },
+    {
+      "company": "Arkbluecross",
+      "ats": "workday",
+      "slug": "arkbluecross:1:abcbs_external_careers/job/little-rock-ar/data-integration-developer-intern_r0013897"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/canada-toronto/software-engineering-intern--ai-inference-systems---summer-2027_jr2030447"
+    },
+    {
+      "company": "Adobe",
+      "ats": "workday",
+      "slug": "adobe:5:external_experienced/job/san-francisco/xmlname-2027-university-graduate---research-scientist-engineer_r173600"
+    },
+    {
+      "company": "Analogdevices",
+      "ats": "workday",
+      "slug": "analogdevices:1:external/job/us-co-colorado-springs-centennial/product-applications-intern_r267465"
+    },
+    {
+      "company": "Adobe",
+      "ats": "workday",
+      "slug": "adobe:5:external_experienced/job/san-jose/xmlname-2027-university-graduate---research-scientist-engineer_r173589"
+    },
+    {
+      "company": "Panduit",
+      "ats": "workday",
+      "slug": "panduit:1:international/job/usa-il-tinley-park-rdg/embedded-firmware-development-engineer_r-30361-1"
+    },
+    {
+      "company": "Ollama",
+      "ats": "ashby",
+      "slug": "ollama"
+    },
+    {
+      "company": "Sygaldry Technologies",
+      "ats": "ashby",
+      "slug": "sygaldry-technologies"
+    },
+    {
+      "company": "Sierraspace",
+      "ats": "workday",
+      "slug": "sierraspace:1:en-us/sierra_space_external_career_site/job/louisville-co/xmlname-2027-summer-internship---test-engineering_r26634-1"
+    },
+    {
+      "company": "Renishaw",
+      "ats": "workday",
+      "slug": "renishaw:3:renishaw/job/wotton-under-edge-uk/work-experience_r10513"
+    },
+    {
+      "company": "Raymondjames",
+      "ats": "workday",
+      "slug": "raymondjames:1:raymondjamesearlycareers/job/pittsburgh-pennsylvania---united-states/xmlname-2027-tristate-capital---enterprise-data-office-summer-associate---pittsburgh--pa_r-0013980"
+    },
+    {
+      "company": "Twin So",
+      "ats": "ashby",
+      "slug": "twin-so"
+    },
+    {
+      "company": "Mtb",
+      "ats": "workday",
+      "slug": "mtb:5:campus/job/buffalo-ny/technology-intern---summer-2027_r92627"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/malvern-worcestershire/graduate-software-engineer_01889729"
+    },
+    {
+      "company": "Monarch Quantum",
+      "ats": "workable",
+      "slug": "monarch-quantum"
+    },
+    {
+      "company": "Moog",
+      "ats": "workday",
+      "slug": "moog:5:moog_external_career_site/job/buffalo-ny/intern--it-computer-science---data-analytics_r-26-21766"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:roche-ext/job/santa-clara/xmlname-2027-summer-intern---product-definition----roche-diagnostic-solution--rds---computational-science-and-informatics--csi----pathology-lab-solution_202611-130687"
+    },
+    {
+      "company": "Bloomberg",
+      "ats": "workday",
+      "slug": "bloomberg:1:bloombergindustrygroup_external_career_site/job/arlington-va---1801-s-bell-indg/engineering-intern---ai-enablement_145846"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-ct-east-hartford-etc--400-main-st--bldg-etc/engineering-intern-summer-2027---agile-software-development---onsite_01885359"
+    },
+    {
+      "company": "Rch",
+      "ats": "workday",
+      "slug": "rch:108:careers/job/main-campus---orange/bi-data-analyst--information-systems_r-33822"
+    },
+    {
+      "company": "Firstpremier",
+      "ats": "workday",
+      "slug": "firstpremier:503:premier_careers/job/sioux-falls-sd/premier-software-development-internship_r-557-1"
+    },
+    {
+      "company": "Citi",
+      "ats": "workday",
+      "slug": "citi:5:2/job/new-york-new-york-united-states/client---global-strategy---macro-group--full-time-analyst--new-york-city---us--2027_26985336"
+    },
+    {
+      "company": "Tapestry",
+      "ats": "workday",
+      "slug": "tapestry:108:tapestry_careers/job/jacksonville-florida-usa-jacksonville/data-analyst-intern_jr23950"
+    },
+    {
+      "company": "Ngc",
+      "ats": "workday",
+      "slug": "ngc:1:northrop_grumman_external_site/job/united-states-california-palmdale/xmlname-2027-associate-software-engineer_r10262843"
+    },
+    {
+      "company": "Moog",
+      "ats": "workday",
+      "slug": "moog:5:moog_external_career_site/job/phoenix-az/associate-electrical-engineer---electronic-design-engineer_r-26-21783"
+    },
+    {
+      "company": "Tmobile",
+      "ats": "workday",
+      "slug": "tmobile:1:external/job/atlanta-georgia/summer-2027-software-engineering-internship_req383974"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-ca-el-segundo-e01--2000-e-el-segundo-blvd--bldg-e01/electrical-engineering-intern--summer-2027-_01892756"
+    },
+    {
+      "company": "Pae",
+      "ats": "workday",
+      "slug": "pae:1:en-us/amentum_careers/job/us-in-crane/electrical-component-test-lab-technician_r0176601-1"
+    },
+    {
+      "company": "Bostondynamics",
+      "ats": "workday",
+      "slug": "bostondynamics:1:boston_dynamics/job/waltham-office-post/electrical-engineer-co-op_r3432"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-va-sterling-291--22640-davis-dr--davis/software-engineer-i--onsite-_01892376"
+    },
+    {
+      "company": "Ms",
+      "ats": "workday",
+      "slug": "ms:5:external/job/new-york-new-york-united-states-of-america/fixed-income-division---associate--etf-desk-quantitative-strategist---new-york-_jr046962"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-ri-portsmouth-ps1--1847-w-main-rd--nimitz-bldg/systems-engrg-2--navy-radars-portsmouth--ri_01892539"
+    },
+    {
+      "company": "Parsons",
+      "ats": "workday",
+      "slug": "parsons:5:en-us/search/job/us---md-field-location/software-developer_r189210"
+    },
+    {
+      "company": "Philips",
+      "ats": "workday",
+      "slug": "philips:3:jobs-and-careers/job/san-diego-california-united-states/intern---mba-marketing---san-diego--ca---summer-2027_593270"
+    },
+    {
+      "company": "Gdit",
+      "ats": "workday",
+      "slug": "gdit:5:external_career_site/job/usa-fl-hurlburt-field---229-cody-ave-flc017/data-scientist_rq230485-1"
+    },
+    {
+      "company": "Texascapitalbank",
+      "ats": "workday",
+      "slug": "texascapitalbank:12:careers/job/richardson-tx/xmlname-2027-technology-intern_jr106385-1"
+    },
+    {
+      "company": "Tmx",
+      "ats": "workday",
+      "slug": "tmx:3:tmx_careers/job/toronto---100-adelaide-st-w/student-intern--developer_r-6770"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:search/job/milpitas-ca/computer-vision---algorithm-engineering-intern_2643019"
+    },
+    {
+      "company": "Racetrac",
+      "ats": "workday",
+      "slug": "racetrac:5:ssc/job/200-galleria-parkway-se-suite-900-atlanta-ga-30339/operation-data-and-analytics-intern_r10021034"
+    },
+    {
+      "company": "Tmx",
+      "ats": "workday",
+      "slug": "tmx:3:tmx_careers/job/new-york---225-liberty-street/index-research-intern_r-6743"
+    },
+    {
+      "company": "Adobe",
+      "ats": "workday",
+      "slug": "adobe:5:external_experienced/job/san-jose/xmlname-2027-university-graduate---research-scientist-engineer_r173575"
+    },
+    {
+      "company": "Adobe",
+      "ats": "workday",
+      "slug": "adobe:5:external_experienced/job/seattle/xmlname-2027-university-graduate---applied-scientist_r173577"
+    },
+    {
+      "company": "Capitalone",
+      "ats": "workday",
+      "slug": "capitalone:12:capital_one/job/toronto-on/associate--software-engineer--new-grad-card-expansion_r1006041"
+    },
+    {
+      "company": "My7Elevenhr",
+      "ats": "workday",
+      "slug": "my7elevenhr:12:careers/job/ssc-irving-tx/customer-insights-intern_r26_6025"
+    },
+    {
+      "company": "Nike",
+      "ats": "workday",
+      "slug": "nike:1:nke/job/beaverton-oregon/software-engineer-i_r-97300"
+    },
+    {
+      "company": "Mubit",
+      "ats": "ashby",
+      "slug": "mubit"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:search/job/austin-tx/software-application-engineer-intern_2643260-1"
+    },
+    {
+      "company": "Groundswell",
+      "ats": "workday",
+      "slug": "groundswell:12:groundswell/job/mclean-va/technical-consultant--campus-recruiting---entry-level-_jr101106"
+    },
+    {
+      "company": "Myhrabc",
+      "ats": "workday",
+      "slug": "myhrabc:5:global/job/remote-pennsylvania/engineer-i--ai-engineering--applied-genai-_r2613668"
+    },
+    {
+      "company": "Bah",
+      "ats": "workday",
+      "slug": "bah:1:bah_jobs/job/kirtland-afb-nm/lab-technician---test-engineer_r0254608"
+    },
+    {
+      "company": "Statestreet",
+      "ats": "workday",
+      "slug": "statestreet:1:global/job/boston-massachusetts/state-street-product-office---liquidity-product-team--summer-internship-2027_r-801794"
+    },
+    {
+      "company": "Axos",
+      "ats": "workday",
+      "slug": "axos:5:axos/job/ai-automation-developer---jbata_jr6053"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-ct-east-hartford-etc--400-main-st--bldg-etc/associate-software-engineer-i---cds---engine-system-software---onsite_01884098"
+    },
+    {
+      "company": "Boeing",
+      "ats": "workday",
+      "slug": "boeing:1:external_careers/job/usa---huntsville-al/entry-level-electrical-engineer_jr2026527967-1"
+    },
+    {
+      "company": "Ciena",
+      "ats": "workday",
+      "slug": "ciena:5:careers/job/quebec/technicien-technologue-de-laboratoire---lab-technician-technologist---onsite-in-quebec-city_r032192"
+    },
+    {
+      "company": "Shi",
+      "ats": "workday",
+      "slug": "shi:12:shicareers/job/piscataway-nj-usa/idcs-build-specialist_jr4134"
+    },
+    {
+      "company": "Sonyglobal",
+      "ats": "workday",
+      "slug": "sonyglobal:1:sonyglobalcareers/job/remote---california/research-intern-on-generative-and-protective-ai-for-content-creation_jr-119975"
+    },
+    {
+      "company": "Mtb",
+      "ats": "workday",
+      "slug": "mtb:5:campus/job/buffalo-ny/xmlname-2027-technology-development-program---enterprise-resilience-services_r92529"
+    },
+    {
+      "company": "Leidos",
+      "ats": "workday",
+      "slug": "leidos:5:external/job/6314-remoteteleworker-us/data-engineer_r-00198147-1"
+    },
+    {
+      "company": "Granite",
+      "ats": "workday",
+      "slug": "granite:1:careers/job/watsonville-california/people-analytics-intern--data-engineering-_r0000008545"
+    },
+    {
+      "company": "Tmobile",
+      "ats": "workday",
+      "slug": "tmobile:1:external/job/overland-park-kansas/summer-2027-software-engineering-internship_req383981"
+    },
+    {
+      "company": "Ngc",
+      "ats": "workday",
+      "slug": "ngc:1:northrop_grumman_external_site/job/united-states-arizona-chandler/xmlname-2027-software-engineering-intern---chandler-az_r10262806-1"
+    },
+    {
+      "company": "Thehartford",
+      "ats": "workday",
+      "slug": "thehartford:5:careers_external/job/hartford-ct/intern--model---ai-risk-management_r2627969"
+    },
+    {
+      "company": "Withum",
+      "ats": "workday",
+      "slug": "withum:108:cr_career_site/job/whippany/technology-innovation-summer-internship-2027_jr-100748"
+    },
+    {
+      "company": "Huntington",
+      "ats": "workday",
+      "slug": "huntington:12:hnbcareers/job/columbus-oh/vmo-governance-analyst-i_r0077516"
+    },
+    {
+      "company": "Bb",
+      "ats": "workday",
+      "slug": "bb:3:student/job/ottawa-ontario/open-source-software-developer-student_20260369"
+    },
+    {
+      "company": "Raymondjames",
+      "ats": "workday",
+      "slug": "raymondjames:1:raymondjamesearlycareers/job/pittsburgh-pennsylvania---united-states/xmlname-2027-tristate-capital---technology-summer-associate---pittsburgh--pa_r-0013984"
+    },
+    {
+      "company": "Senior Platform Engineer @ Rally",
+      "ats": "ashby",
+      "slug": "rallyuxr"
+    },
+    {
+      "company": "Senior CyberSecurity Engineer @ Rearc",
+      "ats": "ashby",
+      "slug": "rearc"
+    },
+    {
+      "company": "Senior Data Engineer",
+      "ats": "workable",
+      "slug": "provenance-hq"
+    },
+    {
+      "company": "Playtech is looking for a Data Scientist in 37 Kilkis, Latsia, Nicosia 2234, Nicosia, Cyprus",
+      "ats": "smartrecruiters",
+      "slug": "playtech"
     }
   ],
   "greenhouse": [
