@@ -225624,6 +225624,26 @@
       "company": "Senior Software Engineer",
       "ats": "workable",
       "slug": "prointegrate"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:ur/job/milpitas-ca/materials-science---data-analytics-r-d-intern_2643463"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/us-oregon-hillsboro/gpu-compiler-engineering-intern_jr0287517"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:ur/job/milpitas-ca/software-engineering-intern_2643462"
+    },
+    {
+      "company": "Clinical Data Engineer @ Viz.ai",
+      "ats": "ashby",
+      "slug": "viz"
     }
   ],
   "greenhouse": [
