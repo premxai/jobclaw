@@ -227754,6 +227754,26 @@
       "company": "Center For Humane Technology jobs",
       "ats": "lever",
       "slug": "humanetech"
+    },
+    {
+      "company": "Algorized, Inc.",
+      "ats": "lever",
+      "slug": "algorized"
+    },
+    {
+      "company": "Senior Software Engineer, Full-Stack @ Flipturn",
+      "ats": "ashby",
+      "slug": "flipturn"
+    },
+    {
+      "company": "Senior Software Engineer, Operations & Manufacturing @ Karman Industries",
+      "ats": "ashby",
+      "slug": "karman"
+    },
+    {
+      "company": "Brady Corporation is looking for a Software Engineer I in Mexico City, CDMX, Mexico",
+      "ats": "smartrecruiters",
+      "slug": "bradycorporation3"
     }
   ],
   "greenhouse": [
