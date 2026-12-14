@@ -227774,6 +227774,26 @@
       "company": "Brady Corporation is looking for a Software Engineer I in Mexico City, CDMX, Mexico",
       "ats": "smartrecruiters",
       "slug": "bradycorporation3"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:jobsathpe/job/sunnyvale-california-united-states-of-america/electrical-hardware-engineer-i---0t1011_1214966"
+    },
+    {
+      "company": "Aep",
+      "ats": "workday",
+      "slug": "aep:1:aepcareersite/job/tulsa-ok/tfs-asset-analyst-assc_r20814"
+    },
+    {
+      "company": "Data Engineer",
+      "ats": "workable",
+      "slug": "datavue-llc-1"
+    },
+    {
+      "company": "AI Engineer",
+      "ats": "rippling",
+      "slug": "feltsense-ai"
     }
   ],
   "greenhouse": [
