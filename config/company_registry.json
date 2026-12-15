@@ -227794,6 +227794,741 @@
       "company": "AI Engineer",
       "ats": "rippling",
       "slug": "feltsense-ai"
+    },
+    {
+      "company": "Analogdevices",
+      "ats": "workday",
+      "slug": "analogdevices:1:external/job/us-ma-boston/ai-ml-research-intern--physical-intelligence--phd-_r269545"
+    },
+    {
+      "company": "Quickenloans",
+      "ats": "workday",
+      "slug": "quickenloans:5:rocket_careers/job/detroit-mi/software-engineer-i_r-083858"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/bristol-avon-united-kingdom/software-engineer---block-storage-uk_1218994"
+    },
+    {
+      "company": "Capitalone",
+      "ats": "workday",
+      "slug": "capitalone:12:capital_one/job/toronto-on/intern--full-stack-software-engineer---team-pickle---summer-2027_r1007269"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/halifax-nova-scotia-canada/xmlname-2027-summer---cdo--reference-data-analyst-intern--4-months-_r-0000194994"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---software-developer--8-months_r-0000194627-2"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---clao--data-analyst-intern--8-months-_r-0000195050-1"
+    },
+    {
+      "company": "Procore",
+      "ats": "workday",
+      "slug": "procore:12:procore_external_careers/job/us---texas---austin/software-engineer_r0019205"
+    },
+    {
+      "company": "Ag",
+      "ats": "workday",
+      "slug": "ag:3:airbus/job/wichita-ks/long-term-internship---engineering-applications-developer_jr10458337"
+    },
+    {
+      "company": "Amat",
+      "ats": "workday",
+      "slug": "amat:1:external/job/austintx/engineering-technician_r2633441"
+    },
+    {
+      "company": "Marmon",
+      "ats": "workday",
+      "slug": "marmon:501:marmon_internships/job/chicago-il/ai-development-intern--data-services-intern_jr0000047460"
+    },
+    {
+      "company": "Onedigital",
+      "ats": "workday",
+      "slug": "onedigital:504:onedigital/job/orlando-fl/retirement-intern---hybrid--orlando--fl-_r9686"
+    },
+    {
+      "company": "Zoll",
+      "ats": "workday",
+      "slug": "zoll:5:en-us/zollmedicalcorp/job/chelmsford-ma/system-level-debug-technician-i_r21101"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---ecco--data-scientist-intern--4-months-_r-0000194133-2"
+    },
+    {
+      "company": "Workday",
+      "ats": "workday",
+      "slug": "workday:5:workday_early_career/job/usa-ca-pleasanton/data-scientist-intern_jr-0112541"
+    },
+    {
+      "company": "Snapchat",
+      "ats": "workday",
+      "slug": "snapchat:1:sourced/job/los-angeles-california/machine-learning-engineer-intern--summer-2027_h127swemlei"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:cmp/job/us-indianapolis-in/advanced-intelligence-phd-agentic-ai-for-manufacturing-internship_r-116772"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---ecco--data-scientist-intern--4-months-_r-0000194133"
+    },
+    {
+      "company": "Rockwellautomation",
+      "ats": "workday",
+      "slug": "rockwellautomation:1:external_rockwell_automation/job/waterloo-ontario-canada/co-op--robotics-research---physical-ai--summer-2027-_r26-9110-1"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-machine-learning-scientist-intern---ai-for-drug-discovery--aidd-_202612-130852"
+    },
+    {
+      "company": "Pfizer",
+      "ats": "workday",
+      "slug": "pfizer:1:en-us/pfizercareers/job/united-kingdom---walton-oaks/optimization--analytics---recruitment-solutions-undergraduate---data-analytics_4969192"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/summer-2027-student---product-delivery-and-growth--commercial-banking_r-0000195028-1"
+    },
+    {
+      "company": "Leidos",
+      "ats": "workday",
+      "slug": "leidos:5:external/job/eagan-mn/software-developer_r-00199173"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-wealth-management--summer-technology-developer--4-16-months-_r-0000194752-1"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:cmp/job/us-indianapolis-in/advanced-intelligence-phd-embodied-ai-for-real-world-manufacturing-internship_r-116771"
+    },
+    {
+      "company": "Bloomenergy",
+      "ats": "workday",
+      "slug": "bloomenergy:1:bloomenergycareers/job/san-jose-california/procurement-data-analyst-intern_jr-26063-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/montral-quebec-canada/xmlname-2027-summer-capital-markets-qts--software-developer--montreal---4-months_r-0000195042-1"
+    },
+    {
+      "company": "Ngc",
+      "ats": "workday",
+      "slug": "ngc:1:northrop_grumman_external_site/job/united-states-maryland-linthicum/xmlname-2027-associate-software-systems-engineer---engineering-knowledge-systems---linthicum-md_r10264117"
+    },
+    {
+      "company": "Parsons",
+      "ats": "workday",
+      "slug": "parsons:5:en-us/search/job/us---al-huntsville/electrical-engineering-intern---summer-2027_r188919"
+    },
+    {
+      "company": "Analogdevices",
+      "ats": "workday",
+      "slug": "analogdevices:1:external/job/us-vt-colchester/analog-design-engineering_r266807"
+    },
+    {
+      "company": "Marmon",
+      "ats": "workday",
+      "slug": "marmon:501:marmon_internships/job/chicago-il/erp-data-reporting-intern_jr0000047462"
+    },
+    {
+      "company": "Marmon",
+      "ats": "workday",
+      "slug": "marmon:501:marmon_internships/job/norfolk-va/fiber-optics-engineering-intern_jr0000047399"
+    },
+    {
+      "company": "Baxter",
+      "ats": "workday",
+      "slug": "baxter:1:en-us/baxter/job/deerfield-illinois/intern---commercial-analytics_jr-214598-1"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/spring-texas-united-states-of-america/platform-system-hardware-engineer---customer-solutions-engineering_1213922-1"
+    },
+    {
+      "company": "Pae",
+      "ats": "workday",
+      "slug": "pae:1:en-us/amentum_careers/job/us-ca-vandenberg-afb/hardware-engineer-junior_r0177510"
+    },
+    {
+      "company": "Holycross",
+      "ats": "workday",
+      "slug": "holycross:12:careers/job/worcester-ma/statistician--seasonal-athletics-_jreq-000616"
+    },
+    {
+      "company": "Abbott",
+      "ats": "workday",
+      "slug": "abbott:5:abbottcareers/job/united-states--madison--1-exact-lane/associate-product-manager_31168365-2"
+    },
+    {
+      "company": "Cvshealth",
+      "ats": "workday",
+      "slug": "cvshealth:1:private_postings_intern_conversion_only/job/ny---new-york/data-engineer---ug-intern-conversion_r1055224"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/summer-2027-student---data-analyst--personal-banking_r-0000194713-1"
+    },
+    {
+      "company": "Snapchat",
+      "ats": "workday",
+      "slug": "snapchat:1:sourced/job/bellevue-washington/research-intern---umap-2027_h127ri"
+    },
+    {
+      "company": "Tmobile",
+      "ats": "workday",
+      "slug": "tmobile:1:external/job/bellevue-washington/summer-2027-ai-engineering-internship_req384639"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---ecco--data-intern--4-months-_r-0000194150-1"
+    },
+    {
+      "company": "Huntington",
+      "ats": "workday",
+      "slug": "huntington:12:hnbcareers/job/columbus-oh/technology-delivery-analyst--elevate-_r0077444"
+    },
+    {
+      "company": "Salesforce",
+      "ats": "workday",
+      "slug": "salesforce:12:futureforce_internships/job/new-york---new-york/summer-2027-intern---ai-builder_jr372300"
+    },
+    {
+      "company": "Cmu",
+      "ats": "workday",
+      "slug": "cmu:115:cmu/job/pittsburgh-pa/innovation-engineer---institute-for-computer-aided-reasoning-in-mathematics--icarm----office-of-the-vice-president-for-research_2025453"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:ur/job/ann-arbor-mi/software-engineering-intern---tooling-analytics---automation_2643517"
+    },
+    {
+      "company": "Baxter",
+      "ats": "workday",
+      "slug": "baxter:1:en-us/baxter/job/raleigh-north-carolina/intern--r-d-software_jr-214588-1"
+    },
+    {
+      "company": "Baxter",
+      "ats": "workday",
+      "slug": "baxter:1:en-us/baxter/job/raleigh-north-carolina/intern---software-systems-engineer_jr-214592-1"
+    },
+    {
+      "company": "Kiongroup",
+      "ats": "workday",
+      "slug": "kiongroup:3:kiongroup/job/grand-rapids-mi-united-states/quality-intern_jr-0099334-1"
+    },
+    {
+      "company": "Pae",
+      "ats": "workday",
+      "slug": "pae:1:en-us/amentum_careers/job/us-ca-vandenberg-afb/hardware-engineer-junior_r0177502"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---aibt-cscoe--agentic-ai-for-drug-discovery-_202612-131832"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:cmp/job/us-indianapolis-in/ai-phd-ml-engineering-intern_r-110863"
+    },
+    {
+      "company": "Abbott",
+      "ats": "workday",
+      "slug": "abbott:5:abbottcareers2/job/united-states--madison--1-exact-lane/associate-product-manager_31168365-1"
+    },
+    {
+      "company": "Peak6Group",
+      "ats": "workday",
+      "slug": "peak6group:1:peak6/job/chicago-il/trading-internship-for-women--summer-2027_jr105061"
+    },
+    {
+      "company": "Analogdevices",
+      "ats": "workday",
+      "slug": "analogdevices:1:external/job/united-kingdom-edinburgh-sc-freer/design-verification-engineering-intern_r267107"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/us-oregon-hillsboro/software-engineer-undergraduate-intern_jr0290009"
+    },
+    {
+      "company": "Aevius",
+      "ats": "ashby",
+      "slug": "aevius"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/sunnyvale-california-united-states-of-america/asic-design-engineer-2_1211208-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/halifax-nova-scotia-canada/xmlname-2027-summer---cdo--reference-data-analyst-intern--4-months-_r-0000194994-1"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/sunnyvale-california-united-states-of-america/cloud-software-developer_1216528-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-wealth-management-summer-data-analyst--4-16-months-_r-0000194759-1"
+    },
+    {
+      "company": "Tmobile",
+      "ats": "workday",
+      "slug": "tmobile:1:external/job/bellevue-washington/summer-2027-ai-engineering-internship_req384737"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-capital-markets--qts---software-developer--4-months_r-0000195035-1"
+    },
+    {
+      "company": "Analogdevices",
+      "ats": "workday",
+      "slug": "analogdevices:1:external/job/united-kingdom-edinburgh-sc-freer/digital-design-engineering-intern_r267109"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/summer-2027-student---data-analyst--commercial-banking_r-0000195011-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-rbc-borealis---software-developer--4-8-months_r-0000194849-1"
+    },
+    {
+      "company": "Invenergyllc",
+      "ats": "workday",
+      "slug": "invenergyllc:1:en-us/invenergycareers/job/chicago-il/intern--data-engineering--operations-engineering-_r11546-1"
+    },
+    {
+      "company": "Ryan",
+      "ats": "workday",
+      "slug": "ryan:1:ryancareers/job/plano/full-stack-ai-engineer_r0019979-1"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---translational-pharmacokinetics---pharmacodynamics--tpkpd----development-sciences_202612-131359"
+    },
+    {
+      "company": "Freddiemac",
+      "ats": "workday",
+      "slug": "freddiemac:5:external/job/mclean-va/software-engineering-and-data-intern---summer-2027_jr17892"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/roseville-california-united-states-of-america/linux-software-engineer_1217876-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---data-specialists--4-12-months_r-0000194764-2"
+    },
+    {
+      "company": "Huntington",
+      "ats": "workday",
+      "slug": "huntington:12:hnbcareers/job/columbus-oh/technology-delivery-analyst--elevate-_r0077435"
+    },
+    {
+      "company": "Clark",
+      "ats": "workday",
+      "slug": "clark:503:clarkexternal/job/san-diego-ca/construction-scheduling-analyst_r5024712"
+    },
+    {
+      "company": "Kiongroup",
+      "ats": "workday",
+      "slug": "kiongroup:3:en-us/kion_scs/job/grand-rapids-mi-united-states/quality-intern_jr-0099334"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---cdo--product-management-analyst-intern--4-months-_r-0000194773-1"
+    },
+    {
+      "company": "Endurance",
+      "ats": "workday",
+      "slug": "endurance:103:sompointernational/job/london-united-kingdom/ai-solutions-developer-trainee_r5160"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-wealth-management--summer-technology-developer--4-16-months-_r-0000194752-2"
+    },
+    {
+      "company": "Snapchat",
+      "ats": "workday",
+      "slug": "snapchat:1:sourced/job/san-diego-california/embedded-software-engineer--camera--level-3_r0047694"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:cmp/job/us-indianapolis-in/ai-phd-foundation-model-for-clinical-imaging-internship_r-110849"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/summer-2027--pco-national-office---technical-operations_r-0000190455-2"
+    },
+    {
+      "company": "Marmon",
+      "ats": "workday",
+      "slug": "marmon:501:marmon_internships/job/hartselle-al/data-scientist-intern_jr0000047387"
+    },
+    {
+      "company": "Marmon",
+      "ats": "workday",
+      "slug": "marmon:501:marmon_internships/job/manchester-nh/data-science-and-business-analytics-intern_jr0000047415"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/andover-massachusetts-united-states-of-america/storage-systems-software-engineer_1215626-1"
+    },
+    {
+      "company": "Centene",
+      "ats": "workday",
+      "slug": "centene:5:centene_external/job/remote-nc/quality-improvement-undergraduate-summer-intern_1667788-1"
+    },
+    {
+      "company": "Eicl",
+      "ats": "oracle",
+      "slug": "eicl.fa.em5.oraclecloud.com:corp"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---cdo--business-intelligence-developer-engineer-intern--4-months-_r-0000194089-1"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---genentech-gred-computational-sciences---center-of-excellence_202612-131742"
+    },
+    {
+      "company": "Farmcreditbankoftexas",
+      "ats": "greenhouse",
+      "slug": "farmcreditbankoftexas"
+    },
+    {
+      "company": "My7Elevenhr",
+      "ats": "workday",
+      "slug": "my7elevenhr:12:careers/job/ssc-irving-tx/software-engineer-intern_r26_6510"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-rbc-borealis---machine-learning-software-engineer--4-8-months_r-0000194837-1"
+    },
+    {
+      "company": "Clark",
+      "ats": "workday",
+      "slug": "clark:503:clarkexternal/job/los-angeles-ca/construction-scheduling-analyst_r5024710-1"
+    },
+    {
+      "company": "Tel",
+      "ats": "workday",
+      "slug": "tel:3:tel-careers/job/hillsboro-qrs-shared/engineering-technician_r26-02851"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:cmp/job/us-indianapolis-in/ai-phd-visual-analytics-phd-intern_r-115758"
+    },
+    {
+      "company": "My7Elevenhr",
+      "ats": "workday",
+      "slug": "my7elevenhr:12:careers/job/ssc-irving-tx/robotics-engineering-intern_r26_5977"
+    },
+    {
+      "company": "Capitalone",
+      "ats": "workday",
+      "slug": "capitalone:12:capital_one/job/toronto-on/intern--full-stack-software-engineer---team-integrated-storefront---summer-2027_r1007266"
+    },
+    {
+      "company": "Global",
+      "ats": "workday",
+      "slug": "global:1:globalpartnerscareers/job/newton-office/it-retail-l2-support-intern_r0032295-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---software-developer--8-months_r-0000194627-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---hr--ai-engineer-intern--4-months-_r-0000194607"
+    },
+    {
+      "company": "Capitalone",
+      "ats": "workday",
+      "slug": "capitalone:12:capital_one/job/toronto-on/intern--backend-software-engineer---team-customer-acquisitions-app-experience---summer-2027_r1007201"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-capital-markets--qts---software-developer--4-months_r-0000195035"
+    },
+    {
+      "company": "Capitalone",
+      "ats": "workday",
+      "slug": "capitalone:12:capital_one/job/toronto-on/intern--full-stack-software-engineer---team-sprout---summer-2027_r1007268"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-wealth-management-summer-data-analyst--4-16-months-_r-0000194759-2"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-rbc-borealis---software-developer--4-8-months_r-0000194849-2"
+    },
+    {
+      "company": "Snapchat",
+      "ats": "workday",
+      "slug": "snapchat:1:sourced/job/los-angeles-california/software-engineer-intern--summer-2027_h127swei"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/harlow-essex/graduate-electronics-engineer--gdp---september-2027-start-_01891369-1"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:cmp/job/us-indianapolis-in/advanced-intelligence-phd-quantum-computing-simulation-internship_r-116775"
+    },
+    {
+      "company": "Cbrands",
+      "ats": "workday",
+      "slug": "cbrands:5:en-us/cbi_external_careers/job/san-antonio-texas/intern--engineering_r-41686"
+    },
+    {
+      "company": "Invenergyllc",
+      "ats": "workday",
+      "slug": "invenergyllc:1:en-us/invenergycareers/job/chicago-il/intern--applied-ai--enterprise-analytics---ai-_r11904-1"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/harlow-essex/graduate-embedded-software-engineer--gdp---september-2027-start-_01891472"
+    },
+    {
+      "company": "Tp",
+      "ats": "workday",
+      "slug": "tp:107:tp-icap/job/new-york/liquidnet-business-management---analytics-summer-internship_r6050"
+    },
+    {
+      "company": "Pg",
+      "ats": "workday",
+      "slug": "pg:5:1000/job/ivorydale-innovation-center/phd-data---modeling-scientist---north-america-fabric-care_r000164500"
+    },
+    {
+      "company": "Qnity",
+      "ats": "workday",
+      "slug": "qnity:503:jobs/job/wimington-delaware/ai-productivity-and-engineering-specialist_254363w-1"
+    },
+    {
+      "company": "Cae",
+      "ats": "workday",
+      "slug": "cae:3:career/job/arlington-tx/integration-specialist_124906"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:cmp/job/us-indianapolis-in/ai-phd-discovery-data-science-intern-_r-115761"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/us-california-santa-clara/firmware-development-undergraduate-engineer_jr0290066"
+    },
+    {
+      "company": "Capitalone",
+      "ats": "workday",
+      "slug": "capitalone:12:capital_one/job/toronto-on/intern--full-stack-software-engineer---team-tachyon-one---summer-2027_r1007273"
+    },
+    {
+      "company": "Rockwellautomation",
+      "ats": "workday",
+      "slug": "rockwellautomation:1:external-rockwell-automation-early-careers/job/waterloo-ontario-canada/co-op--robotics-research---physical-ai--summer-2027-_r26-9110"
+    },
+    {
+      "company": "Boskalis",
+      "ats": "smartrecruiters",
+      "slug": "boskalis"
+    },
+    {
+      "company": "Huntington",
+      "ats": "workday",
+      "slug": "huntington:12:hnbcareers/job/columbus-oh/technology-delivery-analyst--elevate-_r0077447"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/new-york-ny-usa/mfe-summer-associate--global-markets_r260026728-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---hr--ai-engineer-intern--4-months-_r-0000194607-1"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:search/job/ann-arbor-mi/software-engineering-intern---tooling-analytics---automation_2643517-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---cdo--product-management-analyst-intern--4-months-_r-0000194773"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---cdo--business-intelligence-developer-engineer-intern--4-months-_r-0000194089"
+    },
+    {
+      "company": "Mastercard",
+      "ats": "workday",
+      "slug": "mastercard:1:campus/job/vancouver-canada/software-engineer-intern--summer-2027---vancouver--canada_r-287620"
+    },
+    {
+      "company": "Assetmark",
+      "ats": "workday",
+      "slug": "assetmark:5:assetmark_careers/job/charlotte-nc/associate-engineer_req-003976"
+    },
+    {
+      "company": "Cae",
+      "ats": "workday",
+      "slug": "cae:3:career/job/arlington-tx/integration-specialist_124904"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-rbc-borealis---machine-learning-software-engineer--4-8-months_r-0000194837-2"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---data-specialists--4-12-months_r-0000194764-3"
+    },
+    {
+      "company": "Ngc",
+      "ats": "workday",
+      "slug": "ngc:1:northrop_grumman_external_site/job/united-states-maryland-linthicum/xmlname-2027-software-engineer-intern---baltimore-md_r10264008"
+    },
+    {
+      "company": "Capitalone",
+      "ats": "workday",
+      "slug": "capitalone:12:capital_one/job/toronto-on/intern--backend-software-engineer---team-backtothecredit---summer-2027_r1007271"
+    },
+    {
+      "company": "Snapchat",
+      "ats": "workday",
+      "slug": "snapchat:1:sourced/job/los-angeles-california/software-engineer--augmented-reality--level-3_r0047766"
+    },
+    {
+      "company": "Global",
+      "ats": "workday",
+      "slug": "global:1:globalpartnerscareers/job/newton-office/data-science-intern_r0032284"
+    },
+    {
+      "company": "Labcorp",
+      "ats": "workday",
+      "slug": "labcorp:1:external/job/usa---remote---michigan---eastern-time/associate-data-scientist_2642402"
+    },
+    {
+      "company": "Kauffman",
+      "ats": "workday",
+      "slug": "kauffman:1:external/job/headquarters/data---ai-analyst-intern_r215"
+    },
+    {
+      "company": "Cae",
+      "ats": "workday",
+      "slug": "cae:3:career/job/arlington-tx/integration-specialist_124905"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/glenrothes-fife/graduate-test-development-engineer--gdp---september-2027-start-_01892333"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/montral-quebec-canada/xmlname-2027-summer-capital-markets-qts--software-developer--montreal---4-months_r-0000195042"
+    },
+    {
+      "company": "Micron",
+      "ats": "workday",
+      "slug": "micron:1:external/job/richardson-tx/new-college-grad---mixed-signal-design-engineer--hbm_jr120683"
+    },
+    {
+      "company": "Parsons",
+      "ats": "workday",
+      "slug": "parsons:5:en-us/search/job/us---al-huntsville/computer-engineer-internship--summer-2027-_r189637"
+    },
+    {
+      "company": "Adobe",
+      "ats": "workday",
+      "slug": "adobe:5:external_experienced/job/seattle/software-development-engineer---2027-university-graduate_r173579"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---ecco--data-intern--4-months-_r-0000194150"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---clao--data-analyst-intern--8-months-_r-0000195050"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/milpitas-california-united-states-of-america/hpe-labs---research-engineer_1206781-1"
+    },
+    {
+      "company": "Salesforce",
+      "ats": "workday",
+      "slug": "salesforce:12:external_career_site/job/new-york---new-york/summer-2027-intern---ai-builder_jr372300-1"
+    },
+    {
+      "company": "Senior Software Engineer @ BuildOps",
+      "ats": "ashby",
+      "slug": "buildops"
     }
   ],
   "greenhouse": [
