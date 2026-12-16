@@ -228924,6 +228924,221 @@
       "company": "Full Stack Software Engineer",
       "ats": "rippling",
       "slug": "safire"
+    },
+    {
+      "company": "Quantiumgrad",
+      "ats": "greenhouse",
+      "slug": "quantiumgrad"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---ai-biology---translation--aibt-_202612-130999"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-capital-markets--coo-group--data-analyst--8-months-_r-0000195403-1"
+    },
+    {
+      "company": "Equinix",
+      "ats": "workday",
+      "slug": "equinix:1:external/job/redwood-city/forward-deployment-engineering-intern_jr-165052-1"
+    },
+    {
+      "company": "Sonyglobal",
+      "ats": "workday",
+      "slug": "sonyglobal:1:sonyglobalcareers/job/remote---virginia/research-intern---self-evolving-multimodal-foundation-models_jr-120022"
+    },
+    {
+      "company": "Amat",
+      "ats": "workday",
+      "slug": "amat:1:external/job/santa-claraca/marketing-analyst--new-college-grad--master-s--santa-clara--ca-_r2635818"
+    },
+    {
+      "company": "Cranecompany",
+      "ats": "workday",
+      "slug": "cranecompany:5:careers/job/burbank-california/test-engineering-intern--electrical-test-_jr103012"
+    },
+    {
+      "company": "Bah",
+      "ats": "workday",
+      "slug": "bah:1:bah_jobs/job/fort-meade-md/data-scientist_r0255287"
+    },
+    {
+      "company": "Myhrabc",
+      "ats": "workday",
+      "slug": "myhrabc:5:global/job/conshohocken-pa/it-software-development-intern_r2614039"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---technical-systems-analyst--8-12-months_r-0000194814-1"
+    },
+    {
+      "company": "Astrazeneca",
+      "ats": "workday",
+      "slug": "astrazeneca:3:alexion/job/us---boston---ma/summer-2027-statistical-programming-intern_r-266761"
+    },
+    {
+      "company": "Phigroup",
+      "ats": "workday",
+      "slug": "phigroup:12:phihealthcareers/job/tempe-az/safety-intern_req002619"
+    },
+    {
+      "company": "Bloomberg",
+      "ats": "workday",
+      "slug": "bloomberg:1:bloombergindustrygroup_external_career_site/job/arlington-va---1801-s-bell-indg/data-analyst-intern_145487"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-wa-seattle/research-scientist--robotics-research----phd-new-college-grad-2027_jr2031792"
+    },
+    {
+      "company": "Caresource",
+      "ats": "workday",
+      "slug": "caresource:1:caresource/job/remote/xmlname-2027-summer-internship-program---ai-healthcare-operations_r14126"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-ca-santa-clara/research-scientist--autonomous-systems-and-physical-ai-research---phd-new-college-grad-2027_jr2031336-1"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-ma-andover-an1--350-lowell-st--an1-essex-bldg/test-and-validation-engineer-i---2nd-shift_01895254"
+    },
+    {
+      "company": "Bah",
+      "ats": "workday",
+      "slug": "bah:1:bah_jobs/job/mclean-va/intelligence-specialist_r0255435"
+    },
+    {
+      "company": "Barclays",
+      "ats": "workday",
+      "slug": "barclays:3:external_career_site_barclays/job/glasgow-campus/xmlname-2027-customer-and-digital---data-science-graduate-programme-glasgow_jr-0000129328"
+    },
+    {
+      "company": "Rideuta",
+      "ats": "workday",
+      "slug": "rideuta:12:uta/job/salt-lake-city-ut/data-reporting-and-analytics-intern_26-820"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/us-texas-austin/cpu-physical-design-engineering-intern_jr0287135"
+    },
+    {
+      "company": "Leidos",
+      "ats": "workday",
+      "slug": "leidos:5:external/job/huntsville-al/entry-level-computer-scientist_r-00198985"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:externalprivatepostingstudents/job/toronto-ontario-canada/xmlname-2027--ph-n--summer-data-analyst--8-months-_r-0000195115"
+    },
+    {
+      "company": "Tmobile",
+      "ats": "workday",
+      "slug": "tmobile:1:external/job/bellevue-washington/summer-2027-ai-product-innovation-internship_req385135"
+    },
+    {
+      "company": "Salesforce",
+      "ats": "workday",
+      "slug": "salesforce:12:futureforce_internships/job/indiana---indianapolis/summer-2027-intern---finance-operations-associate_jr359638-1"
+    },
+    {
+      "company": "Amainc",
+      "ats": "workday",
+      "slug": "amainc:12:ama_careers/job/remote---indiana/data-analyst_r-100886"
+    },
+    {
+      "company": "Trimble",
+      "ats": "workday",
+      "slug": "trimble:1:en-us/trimblecareers/job/us---co-westminster/ai-agentic-software-engineer_r57806"
+    },
+    {
+      "company": "Cat",
+      "ats": "workday",
+      "slug": "cat:5:caterpillarcareers/job/peterborough-united-kingdom/product-management---12-month-placement-scheme_r0000388673"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer-student-opportunities-technology---operations---technical-systems-analyst--8-12-months_r-0000194814-3"
+    },
+    {
+      "company": "Philolabs",
+      "ats": "ashby",
+      "slug": "philolabs"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-ia-cedar-rapids-137--855-35th-st-ne--bldg-137/embedded-software-engineer--onsite_01895095"
+    },
+    {
+      "company": "Nwis",
+      "ats": "workday",
+      "slug": "nwis:12:nw/job/al600-600-boulevard-south-huntsville-al/software-developer-intern-coop_jr102348"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:roche-ext/job/santa-clara/xmlname-2027-summer-intern--digital-pathology_202611-130718"
+    },
+    {
+      "company": "Salesforce",
+      "ats": "workday",
+      "slug": "salesforce:12:external_career_site/job/indiana---indianapolis/summer-2027-intern---finance-operations-associate_jr359638-2"
+    },
+    {
+      "company": "Tmobile",
+      "ats": "workday",
+      "slug": "tmobile:1:external/job/overland-park-kansas/summer-2027-ai-engineering-intern_req385419"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-capital-markets--coo-group--data-analyst--8-months-_r-0000195403"
+    },
+    {
+      "company": "Keyfactorinccampusrecruiting",
+      "ats": "greenhouse",
+      "slug": "keyfactorinccampusrecruiting"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/canada-toronto/high-speed-serdes-post-silicon-validation-pey_jr0290125"
+    },
+    {
+      "company": "282Fac21 5Bf2 4821 B2E2 C3B80Daa375D",
+      "ats": "ashby",
+      "slug": "282fac21-5bf2-4821-b2e2-c3b80daa375d"
+    },
+    {
+      "company": "Td",
+      "ats": "workday",
+      "slug": "td:3:td_bank_careers/job/belfast-united-kingdom/xmlname-2027-technology-industry-placement---belfast--12-month-placement-_r_1528160"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:externalprivatepostingstudents/job/toronto-ontario-canada/xmlname-2027-insurance--summer-data-analyst--4-months-_r-0000195187"
+    },
+    {
+      "company": "Crowdstrike",
+      "ats": "workday",
+      "slug": "crowdstrike:5:crowdstrikecareers/job/usa---sunnyvale-ca/marketing-and-analytics-launch-intern_r30600"
+    },
+    {
+      "company": "Data Engineer",
+      "ats": "rippling",
+      "slug": "verndale-llc"
     }
   ],
   "greenhouse": [
