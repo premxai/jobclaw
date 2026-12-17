@@ -229139,6 +229139,366 @@
       "company": "Data Engineer",
       "ats": "rippling",
       "slug": "verndale-llc"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/junior-software-developer--summer-2027--co-op-internship----4-months_r260031562"
+    },
+    {
+      "company": "Ngc",
+      "ats": "workday",
+      "slug": "ngc:1:northrop_grumman_external_site/job/united-states-california-manhattan-beach/associate-software-engineer-software-engineer---manhattan-beach-ca--aht-_r10264666"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:externalcareersite/job/spring-texas-united-states-of-america/personal-systems-engineering-internship_3171404-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/data-analyst-intern--summer-2027--co-op-internship----4-months_r260032707"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-ia-cedar-rapids-131--5450-c-ave-ne--bldg-131/ags-software-engineer-1_01895312"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-cfo--summer-markets-data-analyst--4-months-_r-0000195326"
+    },
+    {
+      "company": "Gresearch",
+      "ats": "workday",
+      "slug": "gresearch:103:g-research/job/london-uk/architecture-and-innovation-software-engineering-internship_r3891"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/software-developer--summer-2027--co-op-internship----4-months_r260031568"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/us-oregon-hillsboro/ai-llm-engineering-phd-intern_jr0290233"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-ca-santa-clara/research-scientist--llm-and-foundation-model---phd-new-college-grad-2027_jr2031505"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/software-developer--summer-2027--co-op-internship----12-months_r260031602"
+    },
+    {
+      "company": "Abcfinancial",
+      "ats": "workday",
+      "slug": "abcfinancial:5:abcfinancialservices/job/remote-united-states/data-conversion-analyst_req-1696"
+    },
+    {
+      "company": "Greenlancer",
+      "ats": "rippling",
+      "slug": "greenlancer"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/90-western-pkybedford/xmlname-2027-summer-student-opportunities-capital-markets--qts---software-developer--4-months--halifax_r-0000195037-1"
+    },
+    {
+      "company": "Summer2027",
+      "ats": "greenhouse",
+      "slug": "summer2027"
+    },
+    {
+      "company": "Exponential",
+      "ats": "ashby",
+      "slug": "exponential"
+    },
+    {
+      "company": "Evgo Careers",
+      "ats": "rippling",
+      "slug": "evgo-careers"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/junior-mainframe-developer--summer-2027--co-op-internship----4-months_r260031620"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/cloud-business---strategy-analytics-analyst--summer-2027--co-op-internship----4-months_r260031621"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:jobsathpe/job/milpitas-california-united-states-of-america/hpe-labs---quantum-computing-research-associate-intern_1218730"
+    },
+    {
+      "company": "Coorstek",
+      "ats": "workday",
+      "slug": "coorstek:1:coorstekcareers/job/golden-co/data-engineer-i_r-114845"
+    },
+    {
+      "company": "Gournay Consulting",
+      "ats": "rippling",
+      "slug": "gournay-consulting"
+    },
+    {
+      "company": "Nshs",
+      "ats": "workday",
+      "slug": "nshs:1:ns-eeh/job/sro-corporate-center-warrenville-4201-winfield-road/data-analytics-analyst-i_r51326"
+    },
+    {
+      "company": "Ncratleos",
+      "ats": "workday",
+      "slug": "ncratleos:1:ext_intern/job/atlanta-ga-usa/technology-intern_r1154684"
+    },
+    {
+      "company": "Equiniti",
+      "ats": "workday",
+      "slug": "equiniti:3:opportunities/job/worthing---highdown-house/tracing-analyst_r18216-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/data-scientist-intern--summer-2027--co-op-internship----4-months_r260032703"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:exteu-ac-careersite/job/spring-texas-united-states-of-america/software-internship-roles---hp-solutions--hps-_3167906"
+    },
+    {
+      "company": "Clemson",
+      "ats": "workday",
+      "slug": "clemson:12:clemson_careers/job/clemson-sc/business-intelligence-analyst_jr-11208"
+    },
+    {
+      "company": "Asml",
+      "ats": "workday",
+      "slug": "asml:3:asmlext1/job/san-diego-ca-usa/internship---data-science---computer-vision_j-00361796"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/software-developer--summer-2027--co-op-internship----8-months_r260031597"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/bmo-capital-markets-summer-2027-global-markets-analyst---quantitative-developer--toronto_r260002168"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:externalcareersite/job/corvallis-oregon-united-states-of-america/software-and-engineering-intern-roles---imaging-and-print_3168142-1"
+    },
+    {
+      "company": "Interpublic",
+      "ats": "workday",
+      "slug": "interpublic:5:omc/job/new-york-new-york-united-states-of-america/analyst--weber-analytics_r18780"
+    },
+    {
+      "company": "Amat",
+      "ats": "workday",
+      "slug": "amat:1:external/job/santa-claraca/summer-2027-ai-machine-learning-engineering-intern--master-s-phd--santa-clara--ca-_r2635961"
+    },
+    {
+      "company": "Pgtek",
+      "ats": "workable",
+      "slug": "pgtek"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:wfmathpe/job/spring-texas-united-states-of-america/embedded-software-developer---entry_1218679-1"
+    },
+    {
+      "company": "Steelhead Technologies Inc",
+      "ats": "rippling",
+      "slug": "steelhead-technologies-inc"
+    },
+    {
+      "company": "Ngc",
+      "ats": "workday",
+      "slug": "ngc:1:northrop_grumman_external_site/job/united-states-california-manhattan-beach/associate-software-engineer-software-engineer---manhattan-beach-ca--aht-_r10264670"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:externalcareersite/job/spring-texas-united-states-of-america/enterprise-operations-software-internship_3167271-2"
+    },
+    {
+      "company": "Livenation",
+      "ats": "workday",
+      "slug": "livenation:503:lnexternalsite/job/farringdon-london-united-kingdom/business-analyst---business-intelligence_jr-94880-2"
+    },
+    {
+      "company": "Huntington",
+      "ats": "workday",
+      "slug": "huntington:12:hnbcareers/job/columbus-oh/product-specialist--corporate-ops---transformation_r0077961"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:privileged/job/toronto-on-can/junior-software-developer--summer-2027--co-op-internship----8-months_r260031565"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:externalcareersite/job/spring-texas-united-states-of-america/software-internship-roles---hp-solutions--hps-_3167906-1"
+    },
+    {
+      "company": "Adobe",
+      "ats": "workday",
+      "slug": "adobe:5:external_experienced/job/san-jose/xmlname-2027-university-graduate---research-scientist_r173591"
+    },
+    {
+      "company": "Mastercard",
+      "ats": "workday",
+      "slug": "mastercard:1:corporatecareers/job/new-york-city-new-york/specialist--product-development---management--payment-optimization_r-296692"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:exteu-ac-careersite/job/corvallis-oregon-united-states-of-america/software-and-engineering-intern-roles---imaging-and-print_3168142"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---computational-sciences-center-of-excellence--cscoe----analytics-and-workflows--a-w-_202612-132040"
+    },
+    {
+      "company": "Trimble",
+      "ats": "workday",
+      "slug": "trimble:1:en-us/trimblecareers/job/us---co-westminster/software-product-manager--summer-2027-_r58286"
+    },
+    {
+      "company": "Asml",
+      "ats": "workday",
+      "slug": "asml:3:asmlext1/job/san-jose-ca-usa/internship---e-beam-inspection-algorithm_j-00360937"
+    },
+    {
+      "company": "Radiosystemscorporation",
+      "ats": "workday",
+      "slug": "radiosystemscorporation:501:psbcareers/job/rsc-knoxville/data-engineer-i_jr101119"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-ca-santa-clara/technical-marketing-engineering-intern--openshell-for-robotics-on-jetson---summer-2027_jr2031938"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:exteu-ac-careersite/job/spring-texas-united-states-of-america/enterprise-operations-software-internship_3167271-1"
+    },
+    {
+      "company": "Copart",
+      "ats": "workday",
+      "slug": "copart:12:copart/job/dallas-tx---headquarters/ai-engineer-intern_jr113247"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---data-and-digital-catalysts_202612-132043"
+    },
+    {
+      "company": "Hp",
+      "ats": "workday",
+      "slug": "hp:5:exteu-ac-careersite/job/spring-texas-united-states-of-america/personal-systems-engineering-internship_3171404"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:acjobsite/job/sunnyvale-california-united-states-of-america/aiops-product-manager-graduate_1214043-2"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-ca-santa-clara/phd-research-intern--agentic-cybersecurity---summer-2027_jr2031797"
+    },
+    {
+      "company": "Geaerospace",
+      "ats": "workday",
+      "slug": "geaerospace:5:ge_externalsite/job/cheltenham/data-analytics-and-applied-statistics-lead-engineer_r5044800-1"
+    },
+    {
+      "company": "Inmar",
+      "ats": "workday",
+      "slug": "inmar:1:inmarcareers/job/headquarters-winston-salem-nc/software-engineering-internships--summer-2027_jy2627638"
+    },
+    {
+      "company": "Ag",
+      "ats": "workday",
+      "slug": "ag:3:airbus/job/grand-prairie-tx/short-term-internship---support---services-data-analyst_jr10465376"
+    },
+    {
+      "company": "Leidos",
+      "ats": "workday",
+      "slug": "leidos:5:external/job/bethesda-md/software-engineer_r-00199385"
+    },
+    {
+      "company": "Quilr Inc",
+      "ats": "rippling",
+      "slug": "quilr-inc"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/90-western-pkybedford/xmlname-2027-summer-student-opportunities-capital-markets--qts---software-developer--4-months--halifax_r-0000195037"
+    },
+    {
+      "company": "Hpe",
+      "ats": "workday",
+      "slug": "hpe:5:jobsathpe/job/sunnyvale-california-united-states-of-america/aiops-product-manager-graduate_1214043"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/machine-learning-scientist--frontier-research--ai-for-drug-discovery_202612-132458"
+    },
+    {
+      "company": "Clorox",
+      "ats": "workday",
+      "slug": "clorox:1:inviteclorox/job/spring-hill-ks---usa/data-analytics-intern--part-time-days-_jr24283"
+    },
+    {
+      "company": "Republic",
+      "ats": "workday",
+      "slug": "republic:5:republic/job/remote---usa/full-stack-engineer-i_r-190283"
+    },
+    {
+      "company": "Asml",
+      "ats": "workday",
+      "slug": "asml:3:asmlext1/job/san-jose-ca-usa/internship--optical-engineer_j-00355461"
+    },
+    {
+      "company": "Jj",
+      "ats": "workday",
+      "slug": "jj:5:jj/job/cambridge-massachusetts-united-states-of-america/post-doc--real-world-evidence_r-114867-1"
+    },
+    {
+      "company": "Bremer Whyte Brown & O'Meara jobs",
+      "ats": "lever",
+      "slug": "bremerwhyte"
+    },
+    {
+      "company": "we come in peace.",
+      "ats": "rippling",
+      "slug": "lore-space-technologies"
+    },
+    {
+      "company": "Build things that run in production.",
+      "ats": "rippling",
+      "slug": "tachyonshift"
     }
   ],
   "greenhouse": [
