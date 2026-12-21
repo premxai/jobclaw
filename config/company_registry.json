@@ -231074,6 +231074,326 @@
       "company": "Data Engineer (Clinical)",
       "ats": "workable",
       "slug": "zifo"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---grm--credit-modeling---methodology--intern--4-months-_r-0000195582-1"
+    },
+    {
+      "company": "Talentmanagementsolution",
+      "ats": "workday",
+      "slug": "talentmanagementsolution:3:jonassoftwarecanada/job/canada---markham---ontario/ai-software-engineering-intern_r55999-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:externalprivatepostingstudents/job/toronto-ontario-canada/data-engineer---new-grad_r-0000195391"
+    },
+    {
+      "company": "Motorolasolutions",
+      "ats": "workday",
+      "slug": "motorolasolutions:5:careers/job/glasgow-uk-zuk118/intern-front-end-software-engineer_r70544"
+    },
+    {
+      "company": "Spineandsportsmed",
+      "ats": "lever",
+      "slug": "spineandsportsmed"
+    },
+    {
+      "company": "Keyera",
+      "ats": "workday",
+      "slug": "keyera:10:keyera_careers/job/calgary-suncor-building/leak-detection-co-op_jr3018"
+    },
+    {
+      "company": "Gdit",
+      "ats": "workday",
+      "slug": "gdit:5:external_career_site/job/usa-va-falls-church/gdit-summer-internship-program---summer-2027-data-analytics-associate-internship_rq233985-1"
+    },
+    {
+      "company": "Globalhr",
+      "ats": "workday",
+      "slug": "globalhr:5:rec_rtx_ext_gateway/job/us-md-annapolis-906--2551-riva-rd--bldg-906/software-engineer-new-grad--onsite-_01894343"
+    },
+    {
+      "company": "Tamus",
+      "ats": "workday",
+      "slug": "tamus:1:tamu_external/job/college-station-tx/software-applications-developer-i_r-099752-2"
+    },
+    {
+      "company": "Globalfoundries",
+      "ats": "workday",
+      "slug": "globalfoundries:1:external/job/usa---texas---richardson/new-product-development-test-engineer--2027-new-college-graduate-_jr-2604140"
+    },
+    {
+      "company": "Globalfoundries",
+      "ats": "workday",
+      "slug": "globalfoundries:1:external/job/usa---texas---richardson/new-product-development-test-engineer--2027-new-college-graduate-_jr-2604141"
+    },
+    {
+      "company": "Eversource",
+      "ats": "workday",
+      "slug": "eversource:1:externalsite/job/hooksett-nh/associate-analyst--project-controls--risk-management--hybrid-schedule-_r-033010"
+    },
+    {
+      "company": "Generalmotors",
+      "ats": "workday",
+      "slug": "generalmotors:5:careers_gm/job/warren-michigan-united-states-of-america/xmlname-2027-summer-intern---research-and-developement---display-optical-simulation_jr-202621740"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---ai-foundational-research--aibt--delta-_202612-132642-1"
+    },
+    {
+      "company": "Tutor Intelligence",
+      "ats": "ashby",
+      "slug": "tutor-intelligence"
+    },
+    {
+      "company": "Palisade Research",
+      "ats": "ashby",
+      "slug": "palisade-research"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---roche-genentech-ai-for-drug-discovery--small-molecule-team_202612-132649-1"
+    },
+    {
+      "company": "Elliottdavis",
+      "ats": "workday",
+      "slug": "elliottdavis:5:ed/job/greenville-sc/associate-data-engineer_r1237"
+    },
+    {
+      "company": "Statestreet",
+      "ats": "workday",
+      "slug": "statestreet:1:global/job/boston-massachusetts/software-engineer-ai-engineering--technology-intern---full-time-internship--jan---june-2027-_r-802460"
+    },
+    {
+      "company": "Kelvionholdinggmbh",
+      "ats": "smartrecruiters",
+      "slug": "kelvionholdinggmbh"
+    },
+    {
+      "company": "Mmc",
+      "ats": "workday",
+      "slug": "mmc:1:mmc/job/minneapolis---south-seventh/government-health-consulting-financial-summer-intern---college-program-2027_r_362071"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---grm--quantitative-risk-intern--4-months-_r-0000195404"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-summer---grm--quantitative-risk-intern--4-months-_r-0000195404-1"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:externalprivatepostingstudents/job/montral-quebec-canada/machine-learning-software-engineer---new-grad_r-0000195033"
+    },
+    {
+      "company": "Danaher",
+      "ats": "workday",
+      "slug": "danaher:1:danaherjobs/job/vista-california-united-states/hardware-engineering-intern_r1324660"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:externalprivatepostingstudents/job/toronto-ontario-canada/software-engineer---new-grad_r-0000195493"
+    },
+    {
+      "company": "Santander",
+      "ats": "workday",
+      "slug": "santander:3:santandercareers/job/boston/xmlname-2027-digital-product-management-summer-intern_req1643005"
+    },
+    {
+      "company": "Georgia",
+      "ats": "workday",
+      "slug": "georgia:5:tgc/job/atlanta/data-engineer-i_jr0000009528"
+    },
+    {
+      "company": "Ncr",
+      "ats": "workday",
+      "slug": "ncr:1:ext_non_us/job/bath-gbr/software-engineer-intern-_r0159242"
+    },
+    {
+      "company": "Santander",
+      "ats": "workday",
+      "slug": "santander:3:santandercareers/job/boston/xmlname-2027-risk-model-development-summer-intern_req1643055"
+    },
+    {
+      "company": "Copart",
+      "ats": "workday",
+      "slug": "copart:12:copart/job/dallas-tx---headquarters/software-engineering-intern_jr113335"
+    },
+    {
+      "company": "Tamus",
+      "ats": "workday",
+      "slug": "tamus:1:system-wide_external/job/college-station-tx/software-applications-developer-i_r-099752-1"
+    },
+    {
+      "company": "Bah",
+      "ats": "workday",
+      "slug": "bah:1:bah_jobs/job/mclean-va/software-engineer-intern_r0255712"
+    },
+    {
+      "company": "Lilly",
+      "ats": "workday",
+      "slug": "lilly:115:lly/job/us-houston-tx/associate-director---digital-data-lead_r-117051"
+    },
+    {
+      "company": "Asml",
+      "ats": "workday",
+      "slug": "asml:3:asmlext1/job/san-jose-ca-usa/internship-algoritm-apps-engineer_j-00361586"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---structure---simulation--aidd-_202612-131333"
+    },
+    {
+      "company": "Centific",
+      "ats": "workday",
+      "slug": "centific:1:centific_global/job/remote-work-usa/technical-intern--masters-or-phd-_jr108563-1"
+    },
+    {
+      "company": "Americanadvanced",
+      "ats": "ashby",
+      "slug": "americanadvanced"
+    },
+    {
+      "company": "Black Mountain Dynamics",
+      "ats": "ashby",
+      "slug": "black-mountain-dynamics"
+    },
+    {
+      "company": "Breakmark",
+      "ats": "ashby",
+      "slug": "breakmark"
+    },
+    {
+      "company": "Biobox",
+      "ats": "ashby",
+      "slug": "biobox"
+    },
+    {
+      "company": "Beacons",
+      "ats": "ashby",
+      "slug": "beacons"
+    },
+    {
+      "company": "Bonfireanalytics",
+      "ats": "ashby",
+      "slug": "bonfireanalytics"
+    },
+    {
+      "company": "Aiand",
+      "ats": "ashby",
+      "slug": "aiand"
+    },
+    {
+      "company": "Birdwood",
+      "ats": "ashby",
+      "slug": "birdwood"
+    },
+    {
+      "company": "Alterra Labs",
+      "ats": "ashby",
+      "slug": "alterra-labs"
+    },
+    {
+      "company": "Benchsci",
+      "ats": "ashby",
+      "slug": "benchsci"
+    },
+    {
+      "company": "Bidgely Inc",
+      "ats": "ashby",
+      "slug": "bidgely-inc"
+    },
+    {
+      "company": "Adc",
+      "ats": "ashby",
+      "slug": "adc"
+    },
+    {
+      "company": "Bootloop",
+      "ats": "ashby",
+      "slug": "bootloop"
+    },
+    {
+      "company": "Bondora",
+      "ats": "ashby",
+      "slug": "bondora"
+    },
+    {
+      "company": "Appliedgeometry",
+      "ats": "ashby",
+      "slug": "appliedgeometry"
+    },
+    {
+      "company": "Aarden",
+      "ats": "ashby",
+      "slug": "aarden"
+    },
+    {
+      "company": "Aufinity Group",
+      "ats": "ashby",
+      "slug": "aufinity-group"
+    },
+    {
+      "company": "Arsenals",
+      "ats": "ashby",
+      "slug": "arsenals"
+    },
+    {
+      "company": "Beyondsoft",
+      "ats": "ashby",
+      "slug": "beyondsoft"
+    },
+    {
+      "company": "Arch.Com",
+      "ats": "ashby",
+      "slug": "arch.com"
+    },
+    {
+      "company": "Beforepay",
+      "ats": "ashby",
+      "slug": "beforepay"
+    },
+    {
+      "company": "Bedrockocean",
+      "ats": "ashby",
+      "slug": "bedrockocean"
+    },
+    {
+      "company": "Agon",
+      "ats": "ashby",
+      "slug": "agon"
+    },
+    {
+      "company": "Boltz",
+      "ats": "ashby",
+      "slug": "boltz"
+    },
+    {
+      "company": "Catena Clearing",
+      "ats": "lever",
+      "slug": "catena-clearing"
+    },
+    {
+      "company": "Senior Software Engineer @ Leap",
+      "ats": "ashby",
+      "slug": "leap"
+    },
+    {
+      "company": "Electrical Engineer II",
+      "ats": "rippling",
+      "slug": "ephemeris-net"
     }
   ],
   "greenhouse": [
