@@ -231394,6 +231394,201 @@
       "company": "Electrical Engineer II",
       "ats": "rippling",
       "slug": "ephemeris-net"
+    },
+    {
+      "company": "Centrica",
+      "ats": "workday",
+      "slug": "centrica:3:centrica/job/reading/commercial-analyst-summer-intern_r0093720"
+    },
+    {
+      "company": "Leidos",
+      "ats": "workday",
+      "slug": "leidos:5:external/job/reston-va/junior-growth-production-engineer_r-00199675"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:ur/job/milpitas-ca/research-scientist-intern_2643516"
+    },
+    {
+      "company": "Pnc",
+      "ats": "workday",
+      "slug": "pnc:5:external/job/pa---pittsburgh-15222/technology-undergraduate-intern_r244977-1"
+    },
+    {
+      "company": "Tapestryenergy",
+      "ats": "greenhouse",
+      "slug": "tapestryenergy"
+    },
+    {
+      "company": "Umrfventures",
+      "ats": "greenhouse",
+      "slug": "umrfventures"
+    },
+    {
+      "company": "Geico",
+      "ats": "workday",
+      "slug": "geico:1:en-us/external/job/palo-alto-ca/ai-applied-research---machine-learning-internship--phd-_r0067025"
+    },
+    {
+      "company": "Selfhelp",
+      "ats": "workday",
+      "slug": "selfhelp:108:self_help_careers/job/nc-durham-301-w-main/clean-energy-impact-intern_r-100595"
+    },
+    {
+      "company": "Insulet",
+      "ats": "workday",
+      "slug": "insulet:5:insuletcareers/job/us---massachusetts/intern--product-analytics--june-august-2027--hybrid-_req-2026-18171"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcglobal1/job/toronto-ontario-canada/xmlname-2027-summer---grm--credit-modeling---methodology--intern--4-months-_r-0000195582"
+    },
+    {
+      "company": "Broadcom",
+      "ats": "workday",
+      "slug": "broadcom:1:external_career/job/usa-ca-san-jose-innovation-drive/physical-design-engineer_r028390"
+    },
+    {
+      "company": "Baxter",
+      "ats": "workday",
+      "slug": "baxter:1:en-us/baxter/job/raleigh-north-carolina/intern---embedded-software---r-d_jr-214615-1"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-ca-santa-clara/postdoctoral-researcher--quantum-simulation-and-ai-research---new-college-grad-2027_jr2032089"
+    },
+    {
+      "company": "Wawa",
+      "ats": "workday",
+      "slug": "wawa:1:careers/job/wawa---wawa-inc---corporate-office/finance-internship_jr122357"
+    },
+    {
+      "company": "Baxter",
+      "ats": "workday",
+      "slug": "baxter:1:en-us/baxter/job/round-lake-illinois/intern---r-d---electrical-engineering_jr-214560-1"
+    },
+    {
+      "company": "Interpublic",
+      "ats": "workday",
+      "slug": "interpublic:5:omc/job/new-york-new-york-united-states-of-america/associate--analytics_r20776"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/us-california-folsom/td-memory-quality-and-reliability-engineer_jr0290032"
+    },
+    {
+      "company": "Analogdevices",
+      "ats": "workday",
+      "slug": "analogdevices:1:external/job/us-ma-wilmington/systems-integration-engineering-intern_r267445"
+    },
+    {
+      "company": "Asml",
+      "ats": "workday",
+      "slug": "asml:3:asmlext1/job/wilton-ct-usa/internship---software-engineer_j-00362361"
+    },
+    {
+      "company": "Tcbrands",
+      "ats": "workday",
+      "slug": "tcbrands:1:callaway-careers/job/cgc---hq---carlsbad/summer-2027-internship---artificial-intelligence_jr2023-17029"
+    },
+    {
+      "company": "Tmobile",
+      "ats": "workday",
+      "slug": "tmobile:1:external/job/bellevue-washington/summer-2027-product-manager--ai-consumer-services-internship_req385137"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-ca-santa-clara/treasury-accounting-ai-solution-engineer-intern---summer-2027_jr2031589"
+    },
+    {
+      "company": "Kla",
+      "ats": "workday",
+      "slug": "kla:1:search/job/milpitas-ca/research-scientist-intern_2643516-1"
+    },
+    {
+      "company": "Td",
+      "ats": "workday",
+      "slug": "td:3:td_bank_careers/job/toronto-ontario/engineer-ii---enterprise-metadata-platforms---integration_r_1528668"
+    },
+    {
+      "company": "Nvidia",
+      "ats": "workday",
+      "slug": "nvidia:5:nvidiaexternalcareersite/job/us-ca-santa-clara/system-software-engineer---new-college-grad-2027_jr2031573"
+    },
+    {
+      "company": "Ryder",
+      "ats": "workday",
+      "slug": "ryder:5:rydercareers/job/usa---remote-fl/ai-intern_r192323"
+    },
+    {
+      "company": "Alliance",
+      "ats": "workday",
+      "slug": "alliance:3:en-us/nissanjobs/job/franklin-tennessee---united-states-of-america/customer-loyalty-data-analytics-intern---franklin--tn---summer-2027_r00217433"
+    },
+    {
+      "company": "Centrica",
+      "ats": "workday",
+      "slug": "centrica:3:centrica/job/reading/technology-summer-intern_r0093714"
+    },
+    {
+      "company": "Broadcom",
+      "ats": "workday",
+      "slug": "broadcom:1:external_career/job/usa-ca-san-jose-innovation-drive/physical-design-engineer_r028388-1"
+    },
+    {
+      "company": "Sec",
+      "ats": "workday",
+      "slug": "sec:3:samsung_careers/job/6625-excellence-way-plano-tx-usa/sales-data-analyst-intern_r122815"
+    },
+    {
+      "company": "Rbc",
+      "ats": "workday",
+      "slug": "rbc:3:rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-cae--summer-genai-engineer-co-op--4-months-_r-0000195701"
+    },
+    {
+      "company": "Baxter",
+      "ats": "workday",
+      "slug": "baxter:1:en-us/baxter/job/round-lake-illinois/intern---r-d---embedded-software_jr-214617-1"
+    },
+    {
+      "company": "Trimble",
+      "ats": "workday",
+      "slug": "trimble:1:en-us/trimblecareers/job/us---co-westminster/software-engineer_r57531"
+    },
+    {
+      "company": "Echo",
+      "ats": "greenhouse",
+      "slug": "echo"
+    },
+    {
+      "company": "Centific",
+      "ats": "workday",
+      "slug": "centific:1:centific_global/job/remote-work-usa/technical-intern--masters-or-phd--20_jr108789-1"
+    },
+    {
+      "company": "Broadcom",
+      "ats": "workday",
+      "slug": "broadcom:1:external_career/job/usa-ca-san-jose-innovation-drive/physical-design-engineer_r028391"
+    },
+    {
+      "company": "Software Engineer, Infrastructure @ Griffin",
+      "ats": "ashby",
+      "slug": "griffin"
+    },
+    {
+      "company": "Lead Software Engineer (Agentic AI & Full-Stack)",
+      "ats": "workable",
+      "slug": "jirav"
+    },
+    {
+      "company": "Evolution is looking for a Software Engineer",
+      "ats": "smartrecruiters",
+      "slug": "evolution"
     }
   ],
   "greenhouse": [
