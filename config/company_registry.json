@@ -232779,6 +232779,416 @@
       "company": "Careology",
       "ats": "lever",
       "slug": "careology"
+    },
+    {
+      "company": "Zable",
+      "ats": "ashby",
+      "slug": "zable"
+    },
+    {
+      "company": "Blackstone",
+      "ats": "workday",
+      "slug": "blackstone:1:blackstone_campus_careers/job/new-york/xmlname-2028-blackstone-investment-data-science-summer-analyst_46788"
+    },
+    {
+      "company": "Trinzic",
+      "ats": "workday",
+      "slug": "trinzic:115:trinzic_careers/job/silver-spring-maryland/software-application-developer-intern-for-goes-r-series-satellites_r3002572"
+    },
+    {
+      "company": "Cdw",
+      "ats": "workday",
+      "slug": "cdw:5:careers/job/vernon-hills--200---il/configurations-tech-level-i_r26_00003828"
+    },
+    {
+      "company": "Accenture",
+      "ats": "workday",
+      "slug": "accenture:103:accenturecareers/job/glasgow/data---ai-engineer_r00374265"
+    },
+    {
+      "company": "Trinzic",
+      "ats": "workday",
+      "slug": "trinzic:115:trinzic_careers/job/silver-spring-maryland/software-application-developer-intern-for-goes-r-series-satellites_r3002570"
+    },
+    {
+      "company": "Energytransfer",
+      "ats": "workday",
+      "slug": "energytransfer:503:et/job/houston-texas/engineer---data-initiatives_jr_2610003747-1"
+    },
+    {
+      "company": "Concept",
+      "ats": "ashby",
+      "slug": "concept"
+    },
+    {
+      "company": "Cbcz",
+      "ats": "oracle",
+      "slug": "cbcz.fa.us2.oraclecloud.com:CX_1"
+    },
+    {
+      "company": "Ultra",
+      "ats": "workday",
+      "slug": "ultra:3:um-careers/job/dartmouth-ns-canada/test-engineer_req-12377"
+    },
+    {
+      "company": "Trellix",
+      "ats": "workday",
+      "slug": "trellix:1:en-us/enterprisecareers/job/england-aylesbury/undergraduate-intern---technical_jr0038190"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/business-analyst--summer-2027--co-op-internship----4-months_r260031168"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/software-developer--summer-2027--co-op-internship----4-months_r260031568-1"
+    },
+    {
+      "company": "Ournationalconversation",
+      "ats": "smartrecruiters",
+      "slug": "ournationalconversation"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/junior-mainframe-developer--summer-2027--co-op-internship----4-months_r260031620-1"
+    },
+    {
+      "company": "Beli",
+      "ats": "ashby",
+      "slug": "beli"
+    },
+    {
+      "company": "Arienscompany",
+      "ats": "workday",
+      "slug": "arienscompany:5:external/job/ariens-bw-office-building-the-foundry/data-scientist-intern_r-04360"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/cloud-business---strategy-analytics-analyst--summer-2027--co-op-internship----4-months_r260031621-2"
+    },
+    {
+      "company": "Fa Ewpe Saasfaprod1",
+      "ats": "oracle",
+      "slug": "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com:CX_1"
+    },
+    {
+      "company": "Arienscompany",
+      "ats": "workday",
+      "slug": "arienscompany:5:external/job/wi---brillion/product-management-intern_r-04353"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/software-developer--summer-2027--co-op-internship----12-months_r260031602-2"
+    },
+    {
+      "company": "Intuitivemachines",
+      "ats": "workday",
+      "slug": "intuitivemachines:115:lanterisspace/job/san-jose-ca/simulation-software-engineer_r24263"
+    },
+    {
+      "company": "Newtson",
+      "ats": "ashby",
+      "slug": "newtson"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/agile-center-of-excellence--summer-2027--co-op-internship----4-months_r260031148-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/junior-software-developer--summer-2027--co-op-internship----4-months_r260031562-1"
+    },
+    {
+      "company": "Micron",
+      "ats": "workday",
+      "slug": "micron:1:external/job/san-jose-ca/new-college-grad--engineer--memory-innovation--cmbu-_jr121172"
+    },
+    {
+      "company": "Ultra",
+      "ats": "workday",
+      "slug": "ultra:3:um-careers/job/greenford-greater-london-england-uk/graduate-software-engineer_req-12748-1"
+    },
+    {
+      "company": "Greystar",
+      "ats": "workday",
+      "slug": "greystar:1:campus/job/remote-michigan-remote-michigan-mi/junior-data-engineer_r0200100"
+    },
+    {
+      "company": "Vertexeducation",
+      "ats": "workday",
+      "slug": "vertexeducation:1:vertexcareers/job/glenside-pa/pims-specialist_r12770"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/junior-software-developer--summer-2027--co-op-internship----8-months_r260031565-2"
+    },
+    {
+      "company": "Menarini",
+      "ats": "workday",
+      "slug": "menarini:103:menarini_global_careers/job/remote-field-medical---bridgewater-new-jersey-usa/associate--insights-analyst--us-medical-affairs_jr100134"
+    },
+    {
+      "company": "Cypherpunk",
+      "ats": "ashby",
+      "slug": "cypherpunk"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/junior-software-developer--summer-2027--co-op-internship----8-months_r260031565-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/product-and-strategy-intern--summer-2027--co-op-internship----4-months_r260034601"
+    },
+    {
+      "company": "Caresource",
+      "ats": "workday",
+      "slug": "caresource:1:caresource/job/remote/xmlname-2027-summer-internship-program---it-encounter-modernization-and-automation_r14786"
+    },
+    {
+      "company": "Intel",
+      "ats": "workday",
+      "slug": "intel:1:en-us/external/job/us-arizona-phoenix/ai-software-engineering-summer-intern_jr0288283"
+    },
+    {
+      "company": "Wustl",
+      "ats": "workday",
+      "slug": "wustl:1:external/job/remote/data-analyst--part-time-remote----nephrology_jr99270"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/cloud-business---strategy-analytics-analyst--summer-2027--co-op-internship----4-months_r260031621-1"
+    },
+    {
+      "company": "Texas Democratic Party",
+      "ats": "rippling",
+      "slug": "texas-democratic-party"
+    },
+    {
+      "company": "United",
+      "ats": "workday",
+      "slug": "united:108:direct_apply/job/whq---corporate-support-center-willis-tower/associate-analyst---operations-performance---analytics_whq00027108"
+    },
+    {
+      "company": "Culpertechnology",
+      "ats": "rippling",
+      "slug": "culpertechnology"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/junior-mainframe-developer--summer-2027--co-op-internship----4-months_r260031620-2"
+    },
+    {
+      "company": "Visa",
+      "ats": "workday",
+      "slug": "visa:5:visa_talent_portal/job/us---austin-tx/software-engineer--operations-and-infrastructure_ref082600w-2"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/software-developer--summer-2027--co-op-internship----12-months_r260031602-1"
+    },
+    {
+      "company": "Fedwritersinc",
+      "ats": "greenhouse",
+      "slug": "fedwritersinc"
+    },
+    {
+      "company": "Gfs",
+      "ats": "workday",
+      "slug": "gfs:5:freshstartfoods/job/milton-ontario/cook_r-59661"
+    },
+    {
+      "company": "Edyo",
+      "ats": "oracle",
+      "slug": "edyo.fa.us2.oraclecloud.com:cx"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---applied-ai-for-in-vivo-scientific-workflows_202612-133248"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/software-developer--summer-2027--co-op-internship----8-months_r260031597-1"
+    },
+    {
+      "company": "Caresource",
+      "ats": "workday",
+      "slug": "caresource:1:caresource/job/dayton-wfh/workforce-analytics-department-intern_r14766"
+    },
+    {
+      "company": "Canadiantirecorporation",
+      "ats": "workday",
+      "slug": "canadiantirecorporation:3:enterprise_external_careers_site/job/oakville-on/digital-customer-experience-student---summer-2027--4-months-_jr168644"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/junior-software-developer--summer-2027--co-op-internship----4-months_r260031562-2"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/product-and-strategy-intern--summer-2027--co-op-internship----4-months_r260034601-1"
+    },
+    {
+      "company": "Flir",
+      "ats": "workday",
+      "slug": "flir:1:flircareers/job/us---woodridge-il/college-intern---technical_req38433"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/product-associate--summer-2027--co-op-internship----4-months_r260031145"
+    },
+    {
+      "company": "Trinzic",
+      "ats": "workday",
+      "slug": "trinzic:115:trinzic_careers/job/silver-spring-maryland/software-application-developer-intern-for-goes-r-series-satellites_r3002571"
+    },
+    {
+      "company": "Asuep",
+      "ats": "workday",
+      "slug": "asuep:5:skysonginnovations/job/scottsdale-az/student-marketing-analyst_r1615"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/software-developer--summer-2027--co-op-internship----4-months_r260031568-2"
+    },
+    {
+      "company": "Ultra",
+      "ats": "workday",
+      "slug": "ultra:3:um-careers/job/loudwater-buckinghamshire-england-uk/graduate-software-engineer_req-12751-1"
+    },
+    {
+      "company": "Pae",
+      "ats": "workday",
+      "slug": "pae:1:en-us/amentum_careers/job/us-in-crane/job-posting-title-component-lab-computer-engineer_r0179234"
+    },
+    {
+      "company": "Accenture",
+      "ats": "workday",
+      "slug": "accenture:103:accenturecareers/job/london/data-engineer_r00323198"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/business-analyst--summer-2027--co-op-internship----4-months_r260031168-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/data-scientist-intern--summer-2027--co-op-internship----4-months_r260032703-1"
+    },
+    {
+      "company": "Rush",
+      "ats": "workday",
+      "slug": "rush:501:joinrush/job/chicago-triangle-office-building-tob/forward-deployed-engineer_27108-1"
+    },
+    {
+      "company": "Worldpac",
+      "ats": "workday",
+      "slug": "worldpac:108:worldpac_careers/job/oakbrook-il/associate-ai-engineer_r-0002820-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/product-associate--summer-2027--co-op-internship----4-months_r260031145-3"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/software-developer--summer-2027--co-op-internship----8-months_r260031597-2"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/data-scientist-intern--summer-2027--co-op-internship----4-months_r260032703-2"
+    },
+    {
+      "company": "Chamberlain",
+      "ats": "workday",
+      "slug": "chamberlain:1:systems_llc/job/germantown-wi/electrical-engineer-1_jr31825-1"
+    },
+    {
+      "company": "Trinzic",
+      "ats": "workday",
+      "slug": "trinzic:115:trinzic_careers/job/remote---us/software-application-developer-intern-for-goes-r-series-satellites_r3002568"
+    },
+    {
+      "company": "Trellix",
+      "ats": "workday",
+      "slug": "trellix:1:en-us/enterprisecareers/job/england-aylesbury/undergraduate-intern---technical_jr0038191"
+    },
+    {
+      "company": "Dtna",
+      "ats": "workday",
+      "slug": "dtna:5:dtna_external/job/portland-or-us/vehicle-control-and-upfit-engineer_dt-21066-2"
+    },
+    {
+      "company": "Allpurpose",
+      "ats": "ashby",
+      "slug": "allpurpose"
+    },
+    {
+      "company": "Xylem",
+      "ats": "workday",
+      "slug": "xylem:5:en-us/xylem-careers/job/clackamas/ai-and-automation-solutions-analyst---entry-level_r52250"
+    },
+    {
+      "company": "Coxhealth",
+      "ats": "workday",
+      "slug": "coxhealth:5:coxhealth_external/job/springfield-mo/general-intern---it-software-engineer_r21293-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/agile-center-of-excellence--summer-2027--co-op-internship----4-months_r260031148"
+    },
+    {
+      "company": "Phigroup",
+      "ats": "workday",
+      "slug": "phigroup:12:phiaviationcareers/job/lafayette-la/associate-ai-engineer_req002559"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/data-analyst-intern--summer-2027--co-op-internship----4-months_r260032707-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/data-analyst-intern--summer-2027--co-op-internship----4-months_r260032707-2"
+    },
+    {
+      "company": "Datalab Jobs",
+      "ats": "ashby",
+      "slug": "datalab"
+    },
+    {
+      "company": "Software Engineer I",
+      "ats": "rippling",
+      "slug": "spring-eq"
+    },
+    {
+      "company": "PHONEPE LIMITED is looking for a Data Scientist (ML)",
+      "ats": "smartrecruiters",
+      "slug": "phonepelimited"
     }
   ],
   "greenhouse": [
