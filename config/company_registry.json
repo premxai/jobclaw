@@ -233314,6 +233314,146 @@
       "company": "Engineer II/III , Formulation @ Terrestrial Bio",
       "ats": "ashby",
       "slug": "terrestrialbio"
+    },
+    {
+      "company": "Parsons",
+      "ats": "workday",
+      "slug": "parsons:5:en-us/search/job/us---va-centreville/software-engineer-ts_r190027"
+    },
+    {
+      "company": "Salesforce",
+      "ats": "workday",
+      "slug": "salesforce:12:external_career_site/job/california---san-francisco/summer-2027-intern---product-management--enterprise-security_jr353085"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/data-science-analyst---audit-ai---analytics--summer-2027--co-op-internship----4-months_r260032932-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/business-analyst--data-and-change-management--summer-2027--co-op-internship----4-months_r260035196-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/data-science-analyst---audit-ai---analytics--new-or-recent-graduate-opportunity--immediate-start-date---1-year-contract_r260035132-1"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/data-analyst--summer-2027--co-op-internship----4-months_r260032930-2"
+    },
+    {
+      "company": "Imerys",
+      "ats": "workday",
+      "slug": "imerys:3:imerys-careers/job/johns-creek-georgia-usa/engineering-intern_req-12418"
+    },
+    {
+      "company": "Copart",
+      "ats": "workday",
+      "slug": "copart:12:copart/job/dallas-tx---headquarters/software-engineering-intern_jr113572"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/data-science-analyst---audit-ai---analytics--new-or-recent-graduate-opportunity--immediate-start-date---1-year-contract_r260035132"
+    },
+    {
+      "company": "Caresource",
+      "ats": "workday",
+      "slug": "caresource:1:caresource/job/remote/xmlname-2027-summer-internship-program---quality-and-performance-outcomes_r14177"
+    },
+    {
+      "company": "Tsc",
+      "ats": "workday",
+      "slug": "tsc:12:en-us/tsc-careers/job/plymouth-ma/hardware-engineering-spring-intern_jr2876-2"
+    },
+    {
+      "company": "Roche",
+      "ats": "workday",
+      "slug": "roche:3:rog-a2o-gene/job/south-san-francisco/xmlname-2027-summer-intern---public-affairs---access--evidence-for-access--technical-institute_202612-131036"
+    },
+    {
+      "company": "Salesforce",
+      "ats": "workday",
+      "slug": "salesforce:12:futureforce_internships/job/california---san-francisco/summer-2027-intern---product-management--enterprise-security_jr353085-2"
+    },
+    {
+      "company": "Orthoclinical",
+      "ats": "workday",
+      "slug": "orthoclinical:1:search/job/us---texas/informatics-solution-engineer_r0017196"
+    },
+    {
+      "company": "Mtb",
+      "ats": "workday",
+      "slug": "mtb:5:campus/job/buffalo-ny/xmlname-2027-management-development-program---consumer-deposit-products_r89226"
+    },
+    {
+      "company": "Altis",
+      "ats": "ashby",
+      "slug": "altis"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/data-science-analyst---audit-ai---analytics--summer-2027--co-op-internship----4-months_r260032932-2"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/data-science-analyst---audit-ai---analytics--new-or-recent-graduate-opportunity--immediate-start-date_r260035130-1"
+    },
+    {
+      "company": "Tsc",
+      "ats": "workday",
+      "slug": "tsc:12:en-us/tsc-careers/job/plymouth-ma/computer-engineering-spring-intern_jr2877-2"
+    },
+    {
+      "company": "Parsons",
+      "ats": "workday",
+      "slug": "parsons:5:en-us/search/job/us---co-westminster/electro-optical-systems---computer-vision-intern---summer-2027_r189936"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:campus/job/toronto-on-can/valuation-product-controls-analyst--summer-2027--co-op-internship----8-months_r260032874-1"
+    },
+    {
+      "company": "Osu",
+      "ats": "workday",
+      "slug": "osu:1:osucareers/job/columbus-campus/research-administration-management-analyst---cancer-trials_r164937-2"
+    },
+    {
+      "company": "Fhlbtopeka",
+      "ats": "workday",
+      "slug": "fhlbtopeka:1:fhlbt/job/topeka-kansas/data-management-and-analytics-intern_jr100410"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/data-analyst--summer-2027--co-op-internship----4-months_r260032930-1"
+    },
+    {
+      "company": "Motorolasolutions",
+      "ats": "workday",
+      "slug": "motorolasolutions:5:careers/job/allen-tx-tx139/embedded-software-engineer_r71451"
+    },
+    {
+      "company": "Bmo",
+      "ats": "workday",
+      "slug": "bmo:3:external/job/toronto-on-can/data-science-analyst---audit-ai---analytics--new-or-recent-graduate-opportunity--immediate-start-date_r260035130"
+    },
+    {
+      "company": "Globalfoundries",
+      "ats": "workday",
+      "slug": "globalfoundries:1:external/job/usa---california---santa-clara/cpu-ip-design-engineer--2027-new-college-graduate-_jr-2604077"
+    },
+    {
+      "company": "Softpers Interactive is looking for a Software Engineer Level II in DHA Phase 3 Sector XX Lahore, Lahore, Pakistan",
+      "ats": "smartrecruiters",
+      "slug": "softpersinteractive"
     }
   ],
   "greenhouse": [
